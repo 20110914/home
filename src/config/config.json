@@ -1,0 +1,225 @@
+{
+  "name": "沈幼楚的引导页",
+  "favicon": "https://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640",
+  "keywords": "SHENYOUCHU,WENWAN,温婉,沈幼楚,个人主页,主页",
+  "description": "SHENYOUCHUの次元，兴趣至上，内容随缘，个人主页",
+  "domain": "",
+  "avatarConfig": {
+    "src": "https://q2.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640",
+    "size": 150,
+    "round": "full",
+    "style": "glint",
+    "hoverAnimate": "top",
+    "hidden": false,
+    "aloneRight": false
+  },
+  "bgConfig": {
+    "bg": [
+      "https://site-file.shenyouchu.cn/bg.mp4"
+    ],
+    "mbg": [
+      "https://site-file.shenyouchu.cn/mp.jpg"
+    ],
+    "audio": "https://site-file.shenyouchu.cn/bg.mp3",
+    "bgStyle": "sakura",
+    "blur": "sm",
+    "cardOpacity": 0.1,
+    "carouselGap": 5,
+    "transitionStyle": "default",
+    "transitionTime": 1,
+    "carousel": false,
+    "autoAnimate": true
+  },
+  "globalStyle": {
+    "primaryColor": "#FFB7C5",
+    "theme": "light",
+    "fallback": null,
+    "fonts": null,
+    "weather": false
+  },
+  "layoutConfig": {
+    "gapSize": "sm",
+    "style": "horizontal",
+    "istTransition": true
+  },
+  "subTitle": "沈幼楚の主页",
+  "subTitleConfig": {
+    "loading": "wave",
+    "typingGap": 10,
+    "style": "desc",
+    "desc": "欢迎光临我的主页呀！请随意浏览，希望你喜欢！",
+    "content": "我叫“沈幼楚”",
+    "gapDelay": 0.25,
+    "heart": true,
+    "typing": true,
+    "loopTyping": true,
+    "shadow": true,
+    "typingCursor": true,
+    "showFrom": true
+  },
+  "links": [
+    {
+      "title": "email",
+      "color": "#000000",
+      "url": "mailto:shenyouchu.cyou@qq.com",
+      "icon": "email"
+    },
+    {
+      "title": "bilibili",
+      "color": "#000000",
+      "url": "https://space.bilibili.com/3493267970722652",
+      "icon": "bilibili"
+    },
+    {
+      "icon": "https://site-file.shenyouchu.cn/qq.ico",
+      "title": "QQ",
+      "color": "#000000",
+      "url": "https://qq.shenyouchu.cn/"
+    },
+    {
+      "title": "微信",
+      "color": "#000000",
+      "icon": "https://site-file.shenyouchu.cn/wx.ico",
+      "url": "https://wx.shenyouchu.cn/"
+    },
+    {
+      "title": "抖音",
+      "color": "#000000",
+      "url": "https://www.douyin.com/user/MS4wLjABAAAA73_oXDBvnNc0O5oEQuqfVylMctgOEvNhSuUiPEoZh6x2cazR5eqZM6AvlaCQFChv",
+      "icon": "https://site-file.shenyouchu.cn/dy.ico"
+    }
+  ],
+  "sites": [
+    {
+      "title": "随机美女小姐姐",
+      "desc": "随机美女小姐姐",
+      "url": "https://mn.shenyouchu.cn/",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
+    },
+    {
+      "title": "可以和我在一起吗？",
+      "desc": "可以和我在一起吗？",
+      "url": "https://520.shenyouchu.cn/",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
+    },
+    {
+      "url": "https://browser.shenyouchu.cn/",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg",
+      "title": "浏览器全面检测",
+      "desc": "浏览器全面检测"
+    },
+    {
+      "title": "沈幼楚の小窝",
+      "desc": "沈幼楚の小窝",
+      "url": "https://blog.shenyouchu.cn/",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
+    },
+    {
+      "title": "长链接生成器",
+      "desc": "长链接生成器",
+      "url": "http://g.8.k.2.n.9.x.4.m.1.y.5.v.7.q.3.i.0.l.6.t.2.b.8.r.4.f.9.z.1.k.6.o.7.h.3.g.2.b.1.r.8.a.3.r.4.c.9.v.2.p.1.n.5.s.7.w.8.y.2.u.9.e.3.i.6.j.1.z.4.t.8.o.2.s.7.q.3.m.5.l.1.b.4.r.9.g.2.z.8.x.4.c.7.v.2.b.1.n.5.m.8.a.3.s.6.f.f.3.0.9.1.0.0.0.7.4.0.1.0.0.2.ip6.arpa",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
+    },
+    {
+      "title": "快手工具箱",
+      "desc": "快手工具箱",
+      "url": "https://kstool.shenyouchu.cn/",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
+    },
+    {
+      "title": "沈幼楚工具箱",
+      "desc": "沈幼楚工具箱",
+      "url": "https://tool.shenyouchu.cn/",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
+    },
+    {
+      "title": "短链接生成器",
+      "desc": "短链接生成器",
+      "url": "https://u.shenyouchu.cn/",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
+    },
+    {
+      "title": "865643993"
+    }
+  ],
+  "sitesConfig": {
+    "cardStyle": "default",
+    "direction": "col",
+    "modalTitle": null,
+    "modalTips": null,
+    "hidden": false,
+    "hoverBlur": false,
+    "hoverScale": false,
+    "hoverFlip": false,
+    "modal": false
+  },
+  "socialConfig": {
+    "loading": "wave",
+    "ripple": true
+  },
+  "sliders": {
+    "title": "技能加点",
+    "color": "#fff",
+    "column": 2,
+    "hidden": false,
+    "data": [
+      {
+        "title": "HTML",
+        "color": "#FFB7C5",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg",
+        "value": "100"
+      },
+      {
+        "title": "PHP",
+        "color": "#FFB7C5",
+        "value": "100",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg"
+      },
+      {
+        "title": "CSS",
+        "color": "#FFB7C5",
+        "value": "100",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg"
+      },
+      {
+        "title": "JS",
+        "color": "#FFB7C5",
+        "value": "100",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg"
+      },
+      {
+        "title": "GO",
+        "color": "#FFB7C5",
+        "value": "100",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg"
+      },
+      {
+        "title": "C",
+        "color": "#FFB7C5",
+        "value": "100",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg"
+      },
+      {
+        "title": "C++",
+        "color": "#FFB7C5",
+        "value": "100",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg"
+      }
+    ]
+  },
+  "footer": {
+    "text": "© 2020 - 2026 By 沈幼楚",
+    "url": "http://shenyouchu.cyou/",
+    "ICP": "赣ICP备2025079356号",
+    "MPSICP": "赣公网安备36073202360982号",
+    "direction": "col-reverse",
+    "isExternal": true
+  },
+  "resources": {
+    "css": [],
+    "js": [
+      "https://site-script.shenyouchu.cn/ttt.js."
+    ],
+    "bodyHtml": null
+  }
+}
