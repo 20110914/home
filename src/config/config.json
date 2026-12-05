@@ -1,279 +1,214 @@
 {
-  "name": "KASUIEの主页✨",
-  "favicon": "/favicon.ico",
-  "keywords": "remio,rem,mio,C.C.,KASUIEの次元,KASUIE的个人博客,KASUIE,个人主页,主页,个人记录,技术博客,个人生活",
-  "description": "KASUIEの次元，兴趣至上，内容随缘，个人主页",
+  "name": "沈幼楚的引导页",
+  "favicon": "https://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640",
+  "keywords": "SHENYOUCHU,WENWAN,温婉,沈幼楚,个人主页,主页",
+  "description": "SHENYOUCHUの次元，兴趣至上，内容随缘，个人主页",
+  "domain": "",
   "avatarConfig": {
-    "src": "https://s2.loli.net/2024/06/19/8zlOyDUnGjXeHpi.webp",
+    "src": "https://q2.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640",
     "size": 150,
     "round": "full",
-    "style": "wave",
+    "style": "glint",
     "hoverAnimate": "top",
     "hidden": false,
     "aloneRight": false
   },
   "bgConfig": {
-    "bg": ["https://s2.loli.net/2024/06/21/euQ48saP7UgMyDr.webp"],
-    "mbg": ["https://s2.loli.net/2024/06/21/59b6eRscAvQWHT1.webp"],
-    "bgStyle": "snow",
-    "blur": "",
+    "bg": [
+      "https://site-file.shenyouchu.cn/bg.mp4"
+    ],
+    "mbg": [
+      "https://site-file.shenyouchu.cn/mp.jpg"
+    ],
+    "audio": "https://site-file.shenyouchu.cn/bg.mp3",
+    "bgStyle": "sakura",
+    "blur": "sm",
     "cardOpacity": 0.1,
-    "carousel": true,
     "carouselGap": 5,
-    "transitionTime": 0.7,
     "transitionStyle": "default",
-    "autoAnimate": false
+    "transitionTime": 1,
+    "carousel": false,
+    "autoAnimate": true
   },
   "globalStyle": {
-    "primaryColor": "#0dbf56",
-    "theme": "switcher",
-    "weather": true
+    "primaryColor": "#FFB7C5",
+    "theme": "light",
+    "fallback": null,
+    "fonts": null,
+    "weather": false
   },
   "layoutConfig": {
-    "gapSize": "lg",
-    "style": "",
+    "gapSize": "sm",
+    "style": "horizontal",
     "istTransition": true
   },
-  "subTitle": "https://v1.hitokoto.cn?c=a&c=b&c=c",
+  "subTitle": "沈幼楚の主页",
   "subTitleConfig": {
-    "typing": true,
     "loading": "wave",
-    "loopTyping": true,
-    "shadow": false,
-    "typingCursor": true,
-    "showFrom": true,
+    "typingGap": 10,
     "style": "desc",
-    "gapDelay": 0.05,
-    "content": "Hello💫，这里是kasuieの主页",
-    "desc": "kasuie是自己胡乱起的，也可以叫我暖暖;已经毕业快两年半了，主要捣鼓一些前端，会点点后端，目标是成为一个温柔的全栈开发，好耶！🥰"
+    "desc": "欢迎光临我的主页呀！请随意浏览，希望你喜欢！",
+    "content": "我叫“沈幼楚”",
+    "gapDelay": 0.25,
+    "heart": true,
+    "typing": true,
+    "loopTyping": true,
+    "shadow": true,
+    "typingCursor": true,
+    "showFrom": true
   },
   "links": [
     {
-      "title": "qq",
-      "color": "#dfba00",
-      "url": "http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=zIvBSvLDRr4MvqFSHcioDwS090ljUYHT&authKey=THHoVVpDZWHfnpZoNf57rDWzwrXmTWtnlN70ljCM6cG9eZ5KTIJcTxrvc7%2B7YdVI&noverify=0&group_code=793752494",
-      "icon": "qq"
-    },
-    {
-      "title": "telegram",
-      "color": "#1da1f2",
-      "url": "https://t.me/PixivLips",
-      "icon": "telegram"
+      "title": "email",
+      "color": "#000000",
+      "url": "mailto:shenyouchu.cyou@qq.com",
+      "icon": "email"
     },
     {
       "title": "github",
       "color": "#000000",
-      "url": "https://github.com/kasuie",
-      "icon": "github"
-    },
-    {
-      "title": "twitter",
-      "color": "#1da1f2",
-      "url": "https://twitter.com/kasuie3",
-      "icon": "twitter"
-    },
-    {
-      "title": "email",
-      "color": "#fd3232",
-      "url": "mailto:i@kasuie.cc",
-      "icon": "email"
-    },
-    {
-      "title": "steam",
-      "color": "#000000",
-      "url": "https://s.team/p/fhwd-fwbn/NWWVGPJV",
-      "icon": "steam"
+      "url": "https://qm.qq.com/q/baNhLsp7q2",
+      "icon": "gitHub"
     },
     {
       "title": "bilibili",
-      "color": "#0088cc",
-      "url": "https://space.bilibili.com/85447052",
+      "color": "#000000",
+      "url": "https://space.bilibili.com/3493267970722652",
       "icon": "bilibili"
+    },
+    {
+      "title": "qq",
+      "color": "#000000",
+      "url": "https://qm.qq.com/q/baNhLsp7q2",
+      "icon": "qq"
     }
   ],
   "sites": [
     {
-      "icon": "https://cs.kasuie.cc/icons/d5570e8a-a826-47be-91b2-f6949b743111.webp!cover",
-      "title": "KASUIEの次元",
-      "url": "https://kasuie.cc",
-      "desc": "博客主页"
+      "title": "随机美女小姐姐",
+      "desc": "随机美女小姐姐",
+      "url": "https://mn.shenyouchu.cn/",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
     },
     {
-      "icon": "https://cs.kasuie.cc/icons/1419ac35-0a57-4359-bb2f-55a26fc52bd8.png!cover",
-      "title": "Mio 导航",
-      "url": "https://nav.kasuie.cc",
-      "desc": "Mio 网站导航"
+      "title": "可以和我在一起吗？",
+      "desc": "可以和我在一起吗？",
+      "url": "https://520.shenyouchu.cn/",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
     },
     {
-      "icon": "https://cs.kasuie.cc/icons/a8cb45a8-c0ec-41e7-ab8f-ff4fe8817230.jpg!cover",
-      "title": "KASUIEのAI",
-      "url": "https://ai.kasuie.cc",
-      "desc": "ChatGPT"
+      "url": "https://prhy.gzonkj.com/web/Index/index.html?pid=1703555",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg",
+      "title": "表白",
+      "desc": "表白"
     },
     {
-      "icon": "https://cs.kasuie.cc/icons/1419ac35-0a57-4359-bb2f-55a26fc52bd8.png!cover",
-      "title": "KASUIEの库",
-      "url": "https://dist.kasuie.cc",
-      "desc": "网盘挂载程序"
+      "title": "沈幼楚の小窝",
+      "desc": "沈幼楚の小窝",
+      "url": "https://blog.shenyouchu.cn/",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
     },
     {
-      "icon": "https://cs.kasuie.cc/icons/0d2e7fe7-3cca-4989-9bb4-4a39cee77801.png!cover",
-      "title": "KASUIEの图床",
-      "url": "https://upload.kasuie.cc",
-      "desc": "图床服务"
+      "title": "长链接生成器",
+      "desc": "长链接生成器",
+      "url": "http://g.8.k.2.n.9.x.4.m.1.y.5.v.7.q.3.i.0.l.6.t.2.b.8.r.4.f.9.z.1.k.6.o.7.h.3.g.2.b.1.r.8.a.3.r.4.c.9.v.2.p.1.n.5.s.7.w.8.y.2.u.9.e.3.i.6.j.1.z.4.t.8.o.2.s.7.q.3.m.5.l.1.b.4.r.9.g.2.z.8.x.4.c.7.v.2.b.1.n.5.m.8.a.3.s.6.f.f.3.0.9.1.0.0.0.7.4.0.1.0.0.2.ip6.arpa",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
     },
     {
-      "icon": "https://cs.kasuie.cc/icons/d5570e8a-a826-47be-91b2-f6949b743111.webp!cover",
-      "title": "监控服务",
-      "url": "https://status.kasuie.cc/status",
-      "desc": "服务程序监控"
+      "title": "快手工具箱",
+      "desc": "快手工具箱",
+      "url": "https://kstool.shenyouchu.cn/",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
     },
     {
-      "icon": "https://cs.kasuie.cc/icons/d5570e8a-a826-47be-91b2-f6949b743111.webp!cover",
-      "title": "KASUIEのDocs",
-      "url": "https://docs.kasuie.cc",
-      "desc": "文档服务"
+      "title": "沈幼楚工具箱",
+      "desc": "沈幼楚工具箱",
+      "url": "https://tool.shenyouchu.cn/",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
     },
     {
-      "icon": "https://cs.kasuie.cc/icons/a8cb45a8-c0ec-41e7-ab8f-ff4fe8817230.jpg!cover",
-      "title": "杂七杂八",
-      "desc": "阿巴阿巴..."
-    },
-    {
-      "icon": "https://cs.kasuie.cc/icons/1419ac35-0a57-4359-bb2f-55a26fc52bd8.png!cover",
-      "title": "喜好生成表",
-      "url": "https://like.kasuie.cc",
-      "desc": "个人喜好生成表"
-    },
-    {
-      "icon": "https://cs.kasuie.cc/icons/cbc99c37-af7a-440b-ae17-76befb78042c.webp!cover",
-      "title": "KASUIEの次元",
-      "url": "https://hexo.kasuie.cc",
-      "desc": "Hexo版本博客程序"
-    },
-    {
-      "icon": "https://cs.kasuie.cc/icons/d5570e8a-a826-47be-91b2-f6949b743111.webp!cover",
-      "title": "KASUIEの次元",
-      "url": "https://v3.kasuie.cc",
-      "desc": "上版本的博客程序(服务关了"
-    },
-    {
-      "icon": "https://cs.kasuie.cc/icons/cbc99c37-af7a-440b-ae17-76befb78042c.webp!cover",
-      "title": "KASUIEの次元",
-      "url": "https://v2.kasuie.cc",
-      "desc": "早期博客主题(v2)"
-    },
-    {
-      "icon": "https://cs.kasuie.cc/icons/cbc99c37-af7a-440b-ae17-76befb78042c.webp!cover",
-      "title": "KASUIEの次元",
-      "url": "https://v1.kasuie.cc",
-      "desc": "早期博客主题(v1)"
-    },
-    {
-      "icon": "https://cs.kasuie.cc/icons/cbc99c37-af7a-440b-ae17-76befb78042c.webp!cover",
-      "title": "KASUIEの次元",
-      "url": "https://v0.kasuie.cc",
-      "desc": "早期博客主题(v0)"
-    },
-    {
-      "icon": "https://cs.kasuie.cc/icons/2ccc4639-8fea-455f-a3b0-ef8073869f2a.jpg",
-      "title": "KASUIEの导航",
-      "url": "https://pixlips.github.io",
-      "desc": "导航页(beta)"
+      "title": "短链接生成器",
+      "desc": "短链接生成器",
+      "url": "https://u.shenyouchu.cn/",
+      "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
     }
   ],
   "sitesConfig": {
+    "cardStyle": "default",
+    "direction": "col",
+    "modalTitle": null,
+    "modalTips": null,
     "hidden": false,
-    "cardStyle": "",
-    "hoverBlur": true,
-    "hoverScale": true,
-    "hoverFlip": true,
-    "direction": "row",
-    "modal": true,
-    "modalTips": "这里大多都是初学时开发的，算是练手的，技术力不高，看起来也很不好看，算是黑历史，但也算是一段记忆的载体了，所以我想把它保存在此。",
-    "modalTitle": ""
+    "hoverBlur": false,
+    "hoverScale": false,
+    "hoverFlip": false,
+    "modal": false
   },
   "socialConfig": {
-    "autoAnimate": true,
     "loading": "wave",
     "ripple": true
   },
   "sliders": {
+    "title": "技能加点",
+    "color": "#fff",
+    "column": 2,
+    "hidden": false,
     "data": [
       {
-        "title": "JavaScript/TypeScript",
-        "value": 70,
-        "icon": "qq"
+        "title": "HTML",
+        "color": "#FFB7C5",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg",
+        "value": "100"
       },
       {
-        "title": "CSS/CSS3",
-        "value": 70,
-        "icon": "qq"
+        "title": "PHP",
+        "color": "#FFB7C5",
+        "value": "100",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg"
       },
       {
-        "title": "React",
-        "value": 40,
-        "icon": "qq"
+        "title": "CSS",
+        "color": "#FFB7C5",
+        "value": "100",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg"
       },
       {
-        "title": "Vue",
-        "value": 60,
-        "icon": "qq"
+        "title": "JS",
+        "color": "#FFB7C5",
+        "value": "100",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg"
       },
       {
-        "title": "Next.js",
-        "value": 50
+        "title": "GO",
+        "color": "#FFB7C5",
+        "value": "100",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg"
       },
       {
-        "title": "Nuxt.js",
-        "value": 20
+        "title": "C",
+        "color": "#FFB7C5",
+        "value": "100",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg"
       },
       {
-        "title": "Three.js",
-        "value": 10
-      },
-      {
-        "title": "Node.js",
-        "value": 30
-      },
-      {
-        "title": "Electron",
-        "value": 5
-      },
-      {
-        "title": "Spring Boot",
-        "value": 40
-      },
-      {
-        "title": "Linux",
-        "value": 60
-      },
-      {
-        "title": "Mysql",
-        "value": 55
-      },
-      {
-        "title": "Docker",
-        "value": 45
+        "title": "C++",
+        "color": "#FFB7C5",
+        "value": "100",
+        "icon": "http://q.qlogo.cn/headimg_dl?dst_uin=3793998653&spec=640&img_type=jpg"
       }
-    ],
-    "title": "技能加点",
-    "color": "linear-gradient(to right, #ffafbd 0%, #c9ffbf 100%)",
-    "hidden": false,
-    "column": 4
+    ]
   },
   "footer": {
-    "text": "© 2020 - 2025 By KASUIE",
-    "url": "https://kasuie.cc",
-    "ICP": "ICP备xxxxxxxx号",
-    "MPSICP": "京公网安备xxxxxxxx号",
+    "text": "© 2020 - 2026 By 沈幼楚",
+    "url": "https://www.shenyouchu.cn/",
+    "ICP": "赣ICP备2025079356号",
+    "MPSICP": "赣公网安备36073202360982号",
     "direction": "col-reverse",
     "isExternal": true
   },
   "resources": {
     "css": [],
     "js": [],
-    "bodyHtml": ""
-  },
-  "domain": "https://remio-home.vercel.app"
+    "bodyHtml": null
+  }
 }
