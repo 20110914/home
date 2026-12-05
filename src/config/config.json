@@ -65,29 +65,23 @@
       "icon": "email"
     },
     {
+      "title": "github",
+      "color": "#000000",
+      "url": "https://qm.qq.com/q/baNhLsp7q2",
+      "icon": "gitHub"
+    },
+    {
       "title": "bilibili",
       "color": "#000000",
       "url": "https://space.bilibili.com/3493267970722652",
       "icon": "bilibili"
     },
     {
-      "icon": "https://site-file.shenyouchu.cn/qq.ico",
-      "title": "QQ",
+      "title": "qq",
       "color": "#000000",
-      "url": "https://qq.shenyouchu.cn/"
+      "url": "https://qm.qq.com/q/baNhLsp7q2",
+      "icon": "qq"
     },
-    {
-      "title": "微信",
-      "color": "#000000",
-      "icon": "https://site-file.shenyouchu.cn/wx.ico",
-      "url": "https://wx.shenyouchu.cn/"
-    },
-    {
-      "title": "抖音",
-      "color": "#000000",
-      "url": "https://www.douyin.com/user/MS4wLjABAAAA73_oXDBvnNc0O5oEQuqfVylMctgOEvNhSuUiPEoZh6x2cazR5eqZM6AvlaCQFChv",
-      "icon": "https://site-file.shenyouchu.cn/dy.ico"
-    }
   ],
   "sites": [
     {
@@ -103,10 +97,10 @@
       "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
     },
     {
-      "url": "https://browser.shenyouchu.cn/",
+      "url": "https://prhy.gzonkj.com/web/Index/index.html?pid=1703555",
       "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg",
-      "title": "浏览器全面检测",
-      "desc": "浏览器全面检测"
+      "title": "表白",
+      "desc": "表白"
     },
     {
       "title": "沈幼楚の小窝",
@@ -137,9 +131,6 @@
       "desc": "短链接生成器",
       "url": "https://u.shenyouchu.cn/",
       "icon": "http://q1.qlogo.cn/headimg_dl?dst_uin=1050925710&spec=640&img_type=jpg"
-    },
-    {
-      "title": "865643993"
     }
   ],
   "sitesConfig": {
@@ -209,7 +200,7 @@
   },
   "footer": {
     "text": "© 2020 - 2026 By 沈幼楚",
-    "url": "http://shenyouchu.cyou/",
+    "url": "https://www.shenyouchu.cn/",
     "ICP": "赣ICP备2025079356号",
     "MPSICP": "赣公网安备36073202360982号",
     "direction": "col-reverse",
@@ -217,9 +208,7 @@
   },
   "resources": {
     "css": [],
-    "js": [
-      "https://site-script.shenyouchu.cn/ttt.js."
-    ],
+    "js": [],
     "bodyHtml": null
   }
 }
